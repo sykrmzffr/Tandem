@@ -1,8 +1,11 @@
-# Tandem
+# Tandem: use an Android tablet as a second monitor for Windows (free, USB)
 
-Use an Android tablet as a second monitor for Windows over a USB cable, with
-touch and pen input. Free and built from our own code. (Formerly called
-FreeDisplay; installing Tandem replaces it and keeps your settings.)
+Tandem turns an Android tablet or phone into a real extra monitor for a Windows
+PC over a USB cable, with touch and pen input, up to 120 Hz, portrait or landscape.
+It is free and open source (MIT), with no account and no subscription.
+(Formerly called FreeDisplay; installing Tandem replaces it and keeps your settings.)
+
+**[Download the latest release](https://github.com/sykrmzffr/Tandem/releases/latest)** · [Website](https://sykrmzffr.github.io/Tandem/) · [FAQ](#faq)
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
@@ -216,6 +219,20 @@ those fail) -> Media Foundation.
 - `host/tools/traytest.ps1`: end-to-end test of the tray menu with adb swipes.
 - `host/tools/nvenctest.cpp`: NVENC speed test without changing displays.
 - `host/tools/touchtest.cpp`, `pentest.cpp`: input-injection diagnostics.
+
+## FAQ
+
+**Is Tandem free?** Yes. It is MIT-licensed and has no trial, account or subscription.
+
+**Does it work over Wi-Fi?** Tandem connects over a USB cable (through adb), not Wi-Fi.
+
+**What do I need?** A 64-bit Windows 11 PC (Windows 10 2004+ should work but is untested) and an Android 8.0+ tablet or phone with USB debugging on. Any GPU works: AMD and NVIDIA use their own encoders, others use Windows' Media Foundation.
+
+**Does it support touch and a stylus?** Yes. Touch is injected as Windows touch input and the pen works as a mouse.
+
+**Is it an alternative to SuperDisplay, Spacedesk or Duet Display?** It does the same job (an Android tablet as a second Windows screen over USB) as a free, open-source app. Tandem is a clean-room project and contains no SuperDisplay code.
+
+**How do I install it?** Download `Tandem.exe` from the releases page, run it, plug in the tablet and tap Allow on its USB debugging prompt. See [Quick start](#quick-start-download-from-github).
 
 ## License
 

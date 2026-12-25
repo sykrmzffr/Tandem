@@ -1,0 +1,8 @@
+# Tandem
+
+> Free, open-source Windows app that turns an Android tablet or phone into a second monitor over USB, with touch and pen input. MIT license.
+
+- [Website](https://sykrmzffr.github.io/Tandem/)
+- [README](https://github.com/sykrmzffr/Tandem#readme)
+- [Latest release](https://github.com/sykrmzffr/Tandem/releases/latest)
+- [Changelog](https://github.com/sykrmzffr/Tandem/blob/main/CHANGELOG.md)
