@@ -2,7 +2,7 @@
 
 Tandem turns an Android tablet or phone into a real extra monitor for a Windows
 PC over a USB cable, with touch and pen input, up to 120 Hz, portrait or landscape.
-It is free and open source (MIT), with no account and no subscription.
+It is free and open source (MIT), with no account, no subscription and no ads.
 (Formerly called FreeDisplay; installing Tandem replaces it and keeps your settings.)
 
 **[Download the latest release](https://github.com/sykrmzffr/Tandem/releases/latest)** · [Website](https://sykrmzffr.github.io/Tandem/) · [FAQ](#faq)
@@ -224,7 +224,7 @@ those fail) -> Media Foundation.
 
 **Is Tandem free?** Yes. It is MIT-licensed and has no trial, account or subscription.
 
-**Does it work over Wi-Fi?** Tandem connects over a USB cable (through adb), not Wi-Fi.
+**Does it work over Wi-Fi?** Not yet. For now Tandem is wired only, over a USB cable (through adb).
 
 **What do I need?** A 64-bit Windows 11 PC (Windows 10 2004+ should work but is untested) and an Android 8.0+ tablet or phone with USB debugging on. Any GPU works: AMD and NVIDIA use their own encoders, others use Windows' Media Foundation.
 
